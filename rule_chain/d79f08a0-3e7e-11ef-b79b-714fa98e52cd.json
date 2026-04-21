@@ -1,0 +1,3184 @@
+{
+  "entityType" : "RULE_CHAIN",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : ""
+    },
+    "configuration" : null,
+    "debugMode" : false,
+    "externalId" : null,
+    "firstRuleNodeId" : {
+      "entityType" : "RULE_NODE",
+      "id" : "6f384f60-3d2d-11f1-91cc-6b926e395940"
+    },
+    "id" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "d79f08a0-3e7e-11ef-b79b-714fa98e52cd"
+    },
+    "name" : "KSP Edge Root Rule Chain",
+    "root" : false,
+    "type" : "EDGE"
+  },
+  "metaData" : {
+    "connections" : [ {
+      "fromIndex" : 0,
+      "toIndex" : 1,
+      "type" : "True"
+    }, {
+      "fromIndex" : 0,
+      "toIndex" : 35,
+      "type" : "False"
+    }, {
+      "fromIndex" : 1,
+      "toIndex" : 2,
+      "type" : "True"
+    }, {
+      "fromIndex" : 1,
+      "toIndex" : 35,
+      "type" : "False"
+    }, {
+      "fromIndex" : 2,
+      "toIndex" : 35,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 0,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 24,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 51,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 64,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 71,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 72,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 73,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 77,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 4,
+      "toIndex" : 79,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 5,
+      "type" : "Post attributes"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 7,
+      "type" : "RPC Request from Device"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 8,
+      "type" : "Other"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 9,
+      "type" : "RPC Request to Device"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 32,
+      "type" : "Post telemetry"
+    }, {
+      "fromIndex" : 10,
+      "toIndex" : 16,
+      "type" : "True"
+    }, {
+      "fromIndex" : 11,
+      "toIndex" : 12,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 21,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 13,
+      "toIndex" : 12,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 14,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 16,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 17,
+      "toIndex" : 19,
+      "type" : "True"
+    }, {
+      "fromIndex" : 17,
+      "toIndex" : 39,
+      "type" : "False"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 27,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 29,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 31,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 19,
+      "toIndex" : 18,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 19,
+      "toIndex" : 20,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 19,
+      "toIndex" : 28,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 20,
+      "toIndex" : 22,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 17,
+      "type" : "SolarPlant"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 23,
+      "type" : "SolarPlant"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 26,
+      "type" : "Solar Plant"
+    }, {
+      "fromIndex" : 23,
+      "toIndex" : 41,
+      "type" : "True"
+    }, {
+      "fromIndex" : 26,
+      "toIndex" : 25,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 28,
+      "toIndex" : 27,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 29,
+      "toIndex" : 30,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 31,
+      "toIndex" : 30,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 32,
+      "toIndex" : 36,
+      "type" : "False"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 34,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 34,
+      "toIndex" : 3,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 35,
+      "toIndex" : 6,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 4,
+      "type" : "True"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 37,
+      "type" : "False"
+    }, {
+      "fromIndex" : 37,
+      "toIndex" : 4,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 38,
+      "toIndex" : 27,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 38,
+      "type" : "True"
+    }, {
+      "fromIndex" : 40,
+      "toIndex" : 70,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 41,
+      "toIndex" : 42,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 41,
+      "toIndex" : 43,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 41,
+      "toIndex" : 44,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 41,
+      "toIndex" : 45,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 45,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 43,
+      "toIndex" : 45,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 44,
+      "toIndex" : 45,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 61,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 46,
+      "toIndex" : 50,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 46,
+      "toIndex" : 68,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 47,
+      "toIndex" : 50,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 50,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 49,
+      "toIndex" : 50,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 50,
+      "toIndex" : 60,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 52,
+      "type" : "True"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 54,
+      "type" : "True"
+    }, {
+      "fromIndex" : 52,
+      "toIndex" : 53,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 53,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 56,
+      "toIndex" : 57,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 58,
+      "type" : "True"
+    }, {
+      "fromIndex" : 58,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 64,
+      "toIndex" : 59,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 65,
+      "toIndex" : 66,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 67,
+      "toIndex" : 66,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 68,
+      "toIndex" : 69,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 47,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 48,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 49,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 50,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 70,
+      "toIndex" : 46,
+      "type" : "True"
+    }, {
+      "fromIndex" : 70,
+      "toIndex" : 50,
+      "type" : "False"
+    }, {
+      "fromIndex" : 71,
+      "toIndex" : 14,
+      "type" : "P341"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 15,
+      "type" : "PLC"
+    }, {
+      "fromIndex" : 73,
+      "toIndex" : 74,
+      "type" : "EnergyMeter"
+    }, {
+      "fromIndex" : 74,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 55,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 76,
+      "toIndex" : 75,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 77,
+      "toIndex" : 78,
+      "type" : "Weather Station"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 11,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 79,
+      "toIndex" : 56,
+      "type" : "EnergyMeter"
+    }, {
+      "fromIndex" : 80,
+      "toIndex" : 81,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 83,
+      "toIndex" : 82,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 87,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 85,
+      "toIndex" : 86,
+      "type" : "Edge"
+    }, {
+      "fromIndex" : 86,
+      "toIndex" : 84,
+      "type" : "Success"
+    } ],
+    "firstNodeIndex" : 0,
+    "nodes" : [ {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 423,
+        "layoutY" : 283
+      },
+      "configuration" : {
+        "originatorTypes" : [ "ENTITY_GROUP" ]
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f384f60-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Is Entity Group",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbOriginatorTypeFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 566,
+        "layoutY" : 195
+      },
+      "configuration" : {
+        "messageTypes" : [ "POST_ATTRIBUTES_REQUEST", "RPC_CALL_FROM_SERVER_TO_DEVICE" ]
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f384f61-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Post attributes or RPC request",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbMsgTypeFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 800,
+        "layoutY" : 219
+      },
+      "configuration" : {
+        "entityGroupId" : null,
+        "entityGroupIsMessageOriginator" : true
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f384f62-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Duplicate To Group Entities",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbDuplicateMsgToGroupNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "Process incoming messages from devices with the alarm rules defined in the device profile. Dispatch all incoming messages with \"Success\" relation type.",
+        "layoutX" : 331,
+        "layoutY" : 406
+      },
+      "configuration" : {
+        "persistAlarmRulesState" : false,
+        "fetchAlarmRulesStateOnStart" : "false"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f384f63-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Device Profile Node",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.profile.TbDeviceProfileNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 1287,
+        "layoutY" : 235
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f384f64-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Timeseries",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 1248,
+        "layoutY" : 540
+      },
+      "configuration" : {
+        "scope" : "CLIENT_SCOPE",
+        "notifyDevice" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        },
+        "sendAttributesUpdatedNotification" : false,
+        "updateAttributesOnlyOnValueChange" : true
+      },
+      "configurationVersion" : 3,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387670-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Client Attributes",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 878,
+        "layoutY" : 447
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387671-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Message Type Switch",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbMsgTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 1290,
+        "layoutY" : 367
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);",
+        "tbelScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387672-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Log RPC from Device",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbLogNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 1240,
+        "layoutY" : 418
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);",
+        "tbelScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387673-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Log Other",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbLogNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 1242,
+        "layoutY" : 484
+      },
+      "configuration" : {
+        "timeoutInSeconds" : 60
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387674-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "RPC Call Request",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.rpc.TbSendRPCRequestNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1713,
+        "layoutY" : 341
+      },
+      "configuration" : {
+        "messageNames" : [ "transformer_oil_temperature", "lv_a_active_power_p", "daily_generation", "sts_addr_1", "active_power" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387675-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2305,
+        "layoutY" : 443
+      },
+      "configuration" : {
+        "originatorSource" : "ENTITY",
+        "preserveOriginatorIfCustomer" : false,
+        "entityType" : "ASSET",
+        "entityNamePattern" : "KSP_Plant",
+        "relationsQuery" : {
+          "fetchLastLevelOnly" : false,
+          "direction" : "FROM",
+          "maxLevel" : 1,
+          "filters" : [ {
+            "relationType" : "Contains",
+            "entityTypes" : [ "ASSET" ]
+          } ]
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387676-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Change to Solar Plant Asset",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbChangeOriginatorNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 2571,
+        "layoutY" : 435
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387677-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Timeseries",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2416,
+        "layoutY" : 544
+      },
+      "configuration" : {
+        "periodValue" : 1,
+        "periodTimeUnit" : "MINUTES",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "parentEntitiesQuery" : {
+          "type" : "single",
+          "entityId" : {
+            "entityType" : "ASSET",
+            "id" : "0e4b4070-50ff-11ef-b4ce-d5aee9e495ad"
+          },
+          "childRelationsQuery" : {
+            "fetchLastLevelOnly" : false,
+            "direction" : "FROM",
+            "maxLevel" : 1,
+            "filters" : [ {
+              "relationType" : "Contains",
+              "entityTypes" : [ "DEVICE" ]
+            } ]
+          }
+        },
+        "aggMappings" : [ {
+          "sourceScope" : "LATEST_TELEMETRY",
+          "source" : "daily_generation",
+          "defaultValue" : 0,
+          "aggFunction" : "SUM",
+          "target" : "totalDaily_generation"
+        } ]
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f387678-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "TotalGeneration",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.latest.telemetry.TbAggLatestTelemetryNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1994,
+        "layoutY" : 428
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "\nfor (var key in msg) {\n    if(key==\"p341_status\")\n    {\n    msg.serviceStatus=msg[key];\n    if(msg[key]&0x0001)\n    msg.serviceStatus=0;\n    if(!msg[key]&0x0001)\n    msg.serviceStatus=3;\n    if(msg[key]&0x0080)\n    msg.serviceStatus=1;\n    if(msg[key]&0x0040)\n    msg.serviceStatus=2;\n    msg.trip=msg[key]&0x0040;\n    msg.alarm=msg[key]&0x0080;\n    }\n    \n    if(key==\"p341_leds\")\n    {\n      msg.alarmOvercurrent=msg[key]&1;\n      msg.alarmEarthFault=msg[key]&2;\n      msg.alarmDfdt=msg[key]&4;\n      msg.alarmLvrt=msg[key]&8;\n      msg.alarmOverVoltage=msg[key]&16;\n      msg.alarmUnderVoltage=msg[key]&32;\n      msg.alarmOverFrequncy=msg[key]&64;\n      msg.alarmUnderFrequncy=msg[key]&128;\n    }\n    \n\n    \n}\n\n\nreturn { msg: msg, metadata: metadata, msgType: msgType }",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d80-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "P341 Data Mapping",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1994,
+        "layoutY" : 503
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var newMsg = {};\nif(msg.main_earth_open&&msg.main_isolator_close&&!msg.main_isolator_open)\nnewMsg.mainIsolator=1;\nelse if(msg.main_earth_open&&!msg.main_isolator_close&&msg.main_isolator_open)\nnewMsg.mainIsolator=0;\nelse if(!msg.main_earth_open&&msg.main_isolator_close&&msg.main_isolator_open)\nnewMsg.mainIsolator=2;\n\nif(!msg.incomer_isolator_open&&msg.incomer_isolator_close)\nnewMsg.incomerIsolator=1;\nelse if(msg.incomer_isolator_open&&!msg.incomer_isolator_close)\nnewMsg.incomerIsolator=0;\n\nif(!msg.main_breaker_close&&msg.main_breaker_open)\nnewMsg.mainBreaker=0;\nelse if(msg.main_breaker_close&&!msg.main_breaker_open)\nnewMsg.mainBreaker=1;\n\n\nreturn { msg: newMsg, metadata: metadata, msgType: msgType }",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d81-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "PLC Data Mapping",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2000,
+        "layoutY" : 350
+      },
+      "configuration" : {
+        "inputValueKey" : "active_power",
+        "outputValueKey" : "avg_active_power",
+        "mathFunction" : "AVG",
+        "aggIntervalType" : "CUSTOM",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 3,
+        "aggIntervalTimeUnit" : "MINUTES",
+        "intervalPersistencePolicy" : "ON_EACH_MESSAGE",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 1,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d82-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Power Avarage",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3086,
+        "layoutY" : 466
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return msg.temperature > 20;",
+        "tbelScript" : "return msg['p341_active_power'] > 0;"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d83-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "check solar radiation",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3570,
+        "layoutY" : 511
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var duration_hours = 0;\nvar output = {};\n// Current date and time in UTC\nvar now = new Date();\n\n// Colombo's timezone offset in minutes (UTC+5:30)\nvar colomboOffset = 5 * 60 + 30; // 5 hours and 30 minutes\n\n// Get the current time offset in minutes from UTC\nvar currentOffset = now.getTimezoneOffset(); // in minutes\n\n// Calculate the total offset to apply\nvar totalOffset = colomboOffset - currentOffset;\n\n// Adjust the date object to Colombo time\nnow.setMinutes(now.getMinutes() + totalOffset);\n\n// Get the hours, minutes, and seconds elapsed since the start of the day in Colombo time\nvar hoursElapsed = now.getHours();\nvar minutesElapsed = now.getMinutes();\nvar secondsElapsed = now.getSeconds();\n\n\noutput.attr_currentTimestamp = metadata.ts;\nif (msg.ss_attr_firstTimestamp1 < metadata.ts&&msg.ss_attr_firstTimestamp1>0) {\n\n    var duration_ms = metadata.ts - msg\n        .ss_attr_firstTimestamp1;\n    duration_hours = duration_ms / (1000 * 60 * 60);\n    output.attr_duration = duration_hours;\n}\n\nif (duration_hours > 0)\n    output.attr_currentPerformanceRatio = (msg.EnergyMeter_dailyGeneration*100) / (msg.avg_solar_radiation * 60180 * 0.215 *\n        0.001 * duration_hours);\n\noutput.attr_EstimatedEnergy = msg.avg_solar_radiation * 60180 *\n    0.215 * 0.001 * duration_hours;\n\n\n\n\nreturn {\n    msg: output,\n    metadata: metadata,\n    msgType:  'POST_ATTRIBUTES_REQUEST'\n};",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d84-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Calculate Current Values",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3300,
+        "layoutY" : 503
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : true,
+        "fetchTo" : "DATA",
+        "clientAttributeNames" : [ ],
+        "sharedAttributeNames" : [ ],
+        "serverAttributeNames" : [ "attr_currentTimestamp", "attr_performanceRatio", "attr_duration", "attr_firstTimestamp1" ],
+        "latestTsKeyNames" : [ "avg_solar_radiation", "solar_radiation", "EnergyMeter_dailyGeneration" ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d85-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Add daily Generation",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3573,
+        "layoutY" : 586
+      },
+      "configuration" : {
+        "inputValueKey" : "solar_radiation",
+        "outputValueKey" : "avg_solar_radiation",
+        "mathFunction" : "AVG",
+        "aggIntervalType" : "DAY",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_MESSAGE",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 1,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d86-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Avg Solar Radiation",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2807,
+        "layoutY" : 470
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d87-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Solar Plant",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbAssetTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3939,
+        "layoutY" : 562
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d88-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save AVG Solar Radiation",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2877,
+        "layoutY" : 822
+      },
+      "configuration" : {
+        "messageNames" : [ "EnergyMeter_generation" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d89-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Check for Energy",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1717,
+        "layoutY" : 186
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : false,
+        "ruleChainId" : "a4991810-0b28-11f1-8bdd-cfe25c37864b"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d8a-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "To Alarms",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3400,
+        "layoutY" : 662
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : false,
+        "ruleChainId" : "5857a4b0-ad5c-11ef-a096-899314d17868"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d8b-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Calculate Yields",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3119,
+        "layoutY" : 603
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return {msg: msg, metadata: metadata, msgType: msgType};",
+        "tbelScript" : "var newMsg = {};\n// Temporary variables to hold starting values for each interval\nnewMsg.total_generation = msg.EnergyMeter_generation;\n\nreturn {msg: newMsg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f389d8c-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Filter Data",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3909,
+        "layoutY" : 342
+      },
+      "configuration" : {
+        "scope" : "SERVER_SCOPE",
+        "notifyDevice" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        },
+        "sendAttributesUpdatedNotification" : false,
+        "updateAttributesOnlyOnValueChange" : false
+      },
+      "configurationVersion" : 3,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c490-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Attributes",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3575,
+        "layoutY" : 436
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "\r\nvar newMsg = {};\r\n// Temporary variables to hold starting values for each interval\r\nnewMsg.attr_firstTimestamp1 = 0;\r\nnewMsg.attr_currentTimestamp = 0 ;\r\nnewMsg.attr_duration = 0;\r\nnewMsg.attr_performanceRatio = 0;\r\n\r\n\r\n\r\n// Initialize a newMsg object for updated values\r\n\r\nreturn {msg: newMsg, metadata: metadata, msgType: 'POST_ATTRIBUTES_REQUEST'};",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c491-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Add Fields",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3936,
+        "layoutY" : 439
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var newMsg = {};\nnewMsg.currentPerformanceRatio_continues =msg.attr_currentPerformanceRatio;\nnewMsg.attr_EstimatedEnergy_continues = msg.attr_EstimatedEnergy;\n\n\n\n\nreturn {msg: newMsg, metadata: metadata,  msgType: 'POST_TELEMETRY_REQUEST'};",
+        "tbelScript" : "var newMsg = {};\nnewMsg.dailyGenerationContinues =msg.attrDailyGeneration;\nnewMsg.monthlyGenerationContinues   = msg.attrMonthlyGeneration;\nnewMsg.yearlyGenerationContinues=     msg.attrYearlyGeneration;\n\n\n\nreturn {msg: newMsg, metadata: metadata,  msgType: 'POST_TELEMETRY_REQUEST'};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c492-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Continues",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 4281,
+        "layoutY" : 467
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c493-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Data",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3934,
+        "layoutY" : 498
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "\n\n\n\n// Initialize output data\nvar data = {};\ndata.currentPerformanceRatio =msg.attr_currentPerformanceRatio;\ndata.EstimatedEnergy_continues = msg.attr_EstimatedEnergy;\ndata.actualDuration=msg.attr_duration;\n// Helper function to calculate UNIX timestamp for specific intervals\nfunction getUnixTimestampForStartOf(interval) {\nvar date = new Date();\n\n// Add offset (UTC+05:30 is 330 minutes ahead of UTC)\nvar offset = 330*60000; // 5 hours and 30 minutes\n\n    \n    if (interval === \"day\") {\n        date.setHours(0, 0, 0, 0); // Set to start of the day\n    } \n    return date.getTime()-offset;\n}\n\n// Calculate timestamps and update data array\nvar dailyTimestamp = getUnixTimestampForStartOf(\"day\");\n\nmetadata.ts=dailyTimestamp;\n\n\n\n// Return the telemetry data\n\n\nreturn {msg: data, metadata: metadata, msgType: 'POST_TELEMETRY_REQUEST'};",
+        "tbelScript" : "// Input variables: accumulated energy generation and previous interval data\n\nvar dailyGeneration = msg.attrDailyGeneration ;\nvar monthlyGeneration = msg.attrMonthlyGeneration ;\nvar yearlyGeneration = msg.attrYearlyGeneration;\n\n// Initialize output data\nvar data = [];\n\n// Helper function to calculate UNIX timestamp for specific intervals\nfunction getUnixTimestampForStartOf(interval) {\nvar date = new Date();\n\n// Add offset (UTC+05:30 is 330 minutes ahead of UTC)\nvar offset = 330*60000; // 5 hours and 30 minutes\n\n    \n    if (interval === \"day\") {\n        date.setHours(0, 0, 0, 0); // Set to start of the day\n    } else if (interval === \"month\") {\n        date.setDate(1);\n        date.setHours(0, 0, 0, 0); // Set to start of the month\n    } else if (interval === \"year\") {\n        date.setMonth(1, 1); // Set to January 1st\n        date.setHours(0, 0, 0, 0);\n    }\n    return date.getTime()-offset;\n}\n\n// Calculate timestamps and update data array\nvar dailyTimestamp = getUnixTimestampForStartOf(\"day\");\nvar monthlyTimestamp = getUnixTimestampForStartOf(\"month\");\nvar yearlyTimestamp = getUnixTimestampForStartOf(\"year\");\n\ndata.push({ ts: dailyTimestamp, values: { dailyGeneration: dailyGeneration } });\ndata.push({ ts: monthlyTimestamp, values: { monthlyGeneration: monthlyGeneration } });\ndata.push({ ts: yearlyTimestamp, values: { yearlyGeneration: yearlyGeneration} });\n\n// Return the telemetry data\n\n\nreturn {msg: data, metadata: metadata, msgType: 'POST_TELEMETRY_REQUEST'};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c494-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Update Timestamp",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1084,
+        "layoutY" : 205
+      },
+      "configuration" : {
+        "messageNames" : [ ],
+        "metadataNames" : [ "source" ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c495-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Block Cloud Data",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 315,
+        "layoutY" : 599
+      },
+      "configuration" : {
+        "msgCount" : 0,
+        "periodInSeconds" : 10,
+        "scriptLang" : "JS",
+        "jsScript" : "var msg = { activityChecker: 1 };\nvar metadata = {};\nvar msgType = \"POST_TELEMETRY_REQUEST\";\n\nreturn { msg: msg, metadata: metadata, msgType: msgType };",
+        "tbelScript" : "var msg = { temp: 42, humidity: 77 };\nvar metadata = { data: 40 };\nvar msgType = \"POST_TELEMETRY_REQUEST\";\n\nreturn { msg: msg, metadata: metadata, msgType: msgType };",
+        "originatorId" : "37c49660-94fa-11ef-92d5-e1801705842e",
+        "originatorType" : "ENTITY_GROUP"
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c496-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Device online checker",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.debug.TbMsgGeneratorNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 328,
+        "layoutY" : 501
+      },
+      "configuration" : {
+        "entityGroupId" : null,
+        "entityGroupIsMessageOriginator" : true
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c497-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "for all inverters",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbDuplicateMsgToGroupNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 669,
+        "layoutY" : 324
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : false,
+        "fetchTo" : "METADATA",
+        "clientAttributeNames" : [ ],
+        "latestTsKeyNames" : [ ],
+        "serverAttributeNames" : [ "active" ],
+        "sharedAttributeNames" : [ ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c498-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "add active as attributes",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1082,
+        "layoutY" : 127
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "// Check if device is inactive based on server attribute\r\n    \r\nreturn metadata.ss_active === \"true\";\r\n\r\n\r\n",
+        "tbelScript" : "return msg.temperature > 20;"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c499-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Device active Status Check",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1348,
+        "layoutY" : 129
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var newMsg = {\r\n    \r\n     work_state_1 : 101,\r\n     active_power : 0.0,\r\n     internal_temperature : 0.0,\r\n     PF : 0,\r\n     apprent_power : 0.0,\r\n     reactive_power : 0.0,\r\n     grid_frequency : 0.0,\r\n     Va : 0.0,\r\n     Vb : 0.0,\r\n     Vc : 0.0,\r\n     current_a : 0.0,\r\n     current_b : 0.0,\r\n     current_c : 0.0,\r\n     dc_power : 0.0,\r\n     current : 0.0,\r\n     dc_current : 0.0,\r\n     dc_voltage : 0.0,\r\n     vendor_operating_state : 0.0\r\n     \r\n\r\n};\r\n\r\nreturn { msg: newMsg, metadata: msg.metadata, msgType: msgType };\r\n",
+        "tbelScript" : "var newMsg = {\r\n    \r\n     work_state_1 : 101,\r\n     active_power : 0.0,\r\n     internal_temperature : 0.0,\r\n     PF : 0,\r\n     apprent_power : 0.0,\r\n     reactive_power : 0.0,\r\n     grid_frequency : 0.0,\r\n     Va : 0.0,\r\n     Vb : 0.0,\r\n     Vc : 0.0,\r\n     current_a : 0.0,\r\n     current_b : 0.0,\r\n     current_c : 0.0,\r\n     dc_power : 0.0,\r\n     current : 0.0,\r\n     dc_current : 0.0,\r\n     dc_voltage : 0.0,\r\n     vendor_operating_state : 0.0\r\n     \r\n\r\n};\r\n\r\nreturn { msg: newMsg, metadata: msg.metadata, msgType: msgType };\r\n"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c49a-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Data Reset Transformation",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3578,
+        "layoutY" : 360
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var output = {};\n// Current date and time in UTC\nvar now = new Date();\n\n// Colombo's timezone offset in minutes (UTC+5:30)\nvar colomboOffset = 5 * 60 + 30; // 5 hours and 30 minutes\n\n// Get the current time offset in minutes from UTC\nvar currentOffset = now.getTimezoneOffset(); // in minutes\n\n// Calculate the total offset to apply\nvar totalOffset = colomboOffset - currentOffset;\n\n// Adjust the date object to Colombo time\nnow.setMinutes(now.getMinutes() + totalOffset);\n\n// Get the hours, minutes, and seconds elapsed since the start of the day in Colombo time\nvar hoursElapsed = now.getHours();\nif(hoursElapsed>5&&hoursElapsed<8)\n    output.attr_firstTimestamp1 = metadata.ts;\n\n\nreturn {\n    msg: output,\n    metadata: metadata,\n    msgType:  'POST_ATTRIBUTES_REQUEST'\n};",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c49b-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Calculate Current Values",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3301,
+        "layoutY" : 414
+      },
+      "configuration" : {
+        "messageNames" : [ "p341_active_power" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38c49c-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "CHeck for P341",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1159,
+        "layoutY" : 865
+      },
+      "configuration" : {
+        "periodValue" : 10,
+        "periodTimeUnit" : "MINUTES",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "parentEntitiesQuery" : {
+          "type" : "single",
+          "entityId" : {
+            "entityType" : "ASSET",
+            "id" : "0e4b4070-50ff-11ef-b4ce-d5aee9e495ad"
+          },
+          "childRelationsQuery" : {
+            "fetchLastLevelOnly" : false,
+            "direction" : "FROM",
+            "maxLevel" : "2",
+            "filters" : [ {
+              "relationType" : "Contains",
+              "entityTypes" : [ "ASSET", "DEVICE" ]
+            } ]
+          }
+        },
+        "aggMappings" : [ {
+          "sourceScope" : "LATEST_TELEMETRY",
+          "source" : "EnergyMeter_generation",
+          "defaultValue" : 0,
+          "aggFunction" : "SUM",
+          "target" : "summ_EnergyMeter_generation"
+        }, {
+          "sourceScope" : "LATEST_TELEMETRY",
+          "source" : "generation",
+          "defaultValue" : 0,
+          "aggFunction" : "SUM",
+          "target" : "sum_EnergyMeter_generation"
+        }, {
+          "sourceScope" : "LATEST_TELEMETRY",
+          "source" : "currentPerformanceRatio_continues",
+          "defaultValue" : 0,
+          "aggFunction" : "AVG",
+          "target" : "avg_currentPerformanceRatio_continues"
+        } ]
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "KSP Plant",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.latest.telemetry.TbAggLatestTelemetryNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3133,
+        "layoutY" : 823
+      },
+      "configuration" : {
+        "inputValueKey" : "EnergyMeter_generation",
+        "outputValueKey" : "EnergyMeter_deltaGeneration",
+        "useCache" : true,
+        "addPeriodBetweenMsgs" : false,
+        "periodValueKey" : "periodInMs",
+        "round" : null,
+        "tellFailureIfDeltaIsNegative" : true,
+        "excludeZeroDeltas" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Energy delta",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.CalculateDeltaNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3418,
+        "layoutY" : 768
+      },
+      "configuration" : {
+        "inputValueKey" : "EnergyMeter_deltaGeneration",
+        "outputValueKey" : "sum_EnergyMeter_dailyGen",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "DAY",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Daily",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3414,
+        "layoutY" : 860
+      },
+      "configuration" : {
+        "inputValueKey" : "EnergyMeter_deltaGeneration",
+        "outputValueKey" : "EnergyMeter_monthlyGeneration",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "MONTH",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba3-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Monthly",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3399,
+        "layoutY" : 916
+      },
+      "configuration" : {
+        "inputValueKey" : "EnergyMeter_deltaGeneration",
+        "outputValueKey" : "EnergyMeter_yearlyGeneration",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "YEAR",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba4-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "yearly",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 3793,
+        "layoutY" : 820
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba5-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1346,
+        "layoutY" : 956
+      },
+      "configuration" : {
+        "inputValueKey" : "sum_EnergyMeter_generation",
+        "outputValueKey" : "sum_EnergyMeter_deltaGen",
+        "useCache" : true,
+        "addPeriodBetweenMsgs" : true,
+        "periodValueKey" : "periodInMs",
+        "round" : null,
+        "tellFailureIfDeltaIsNegative" : true,
+        "excludeZeroDeltas" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f38eba6-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Energy delta",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.CalculateDeltaNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1829,
+        "layoutY" : 1161
+      },
+      "configuration" : {
+        "inputValueKey" : "sum_EnergyMeter_deltaGen",
+        "outputValueKey" : "EnergyMeter_dailyGeneration",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "DAY",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Daily",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1831,
+        "layoutY" : 1225
+      },
+      "configuration" : {
+        "inputValueKey" : "sum_EnergyMeter_deltaGen",
+        "outputValueKey" : "sum_EnergyMeter_monthlyGen",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "MONTH",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Monthly",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1831,
+        "layoutY" : 1281
+      },
+      "configuration" : {
+        "inputValueKey" : "sum_EnergyMeter_deltaGen",
+        "outputValueKey" : "sum_EnergyMeter_yearlyGen",
+        "mathFunction" : "SUM",
+        "aggIntervalType" : "YEAR",
+        "timeZoneId" : "Asia/Colombo",
+        "aggIntervalValue" : 1,
+        "aggIntervalTimeUnit" : "HOURS",
+        "intervalPersistencePolicy" : "ON_EACH_CHECK",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "intervalCheckValue" : 10,
+        "intervalCheckTimeUnit" : "MINUTES",
+        "statePersistencePolicy" : "ON_EACH_CHANGE",
+        "statePersistenceValue" : 1,
+        "statePersistenceTimeUnit" : "MINUTES",
+        "autoCreateIntervals" : false,
+        "periodValue" : 5,
+        "periodTimeUnit" : "MINUTES",
+        "parentEntitiesQuery" : {
+          "type" : "group",
+          "entityGroupId" : null
+        }
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "yearly",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.incoming.TbSimpleAggMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2262,
+        "layoutY" : 974
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b3-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1720,
+        "layoutY" : 112
+      },
+      "configuration" : {
+        "messageNames" : [ "work_state_1" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b4-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "check work_state_1 present",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2002,
+        "layoutY" : 92
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return {msg: msg, metadata: metadata, msgType: msgType};",
+        "tbelScript" : "var workState = msg.work_state_1;\n// var newMsg = msg || {};\nvar newMsg =  {};\n\nif (workState == 0 || workState == 1 || workState == 2 || workState == 3 || workState == 40960){\n        \n        newMsg.workStateColour = \"#6F113A\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\nelse if (workState == 256 || workState == 512 ||  workState == 514 || workState == 2560){\n        \n        newMsg.workStateColour = \"#1373ef\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\nelse if ( workState == 513){\n        \n        newMsg.workStateColour = \"#F527EB\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\nelse if (workState == 768 || workState == 769 || workState == 773 || workState == 774 || workState == 775 || workState == 776 || workState == 777 || workState == 778){\n        \n        newMsg.workStateColour = \"black\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\nelse if (workState == 770 || workState == 771 || workState == 772){\n        \n        newMsg.workStateColour = \"#ca0000\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\nelse if (workState == 101){\n        \n        newMsg.workStateColour = \"#435B63\";\n    \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\nelse {\n        newMsg.workStateColour = \"#ffb300\";\n        \n    return {msg: newMsg , metadata: metadata, msgType: msgType};\n}\n\n\n"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b5-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "translate work state to colour code",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2275,
+        "layoutY" : 121
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b6-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Timeseries",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2002,
+        "layoutY" : 147
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return {msg: msg, metadata: metadata, msgType: msgType};",
+        "tbelScript" : "var workState = msg.work_state_1;\r\n// var newMsg = msg || {};\r\nvar newMsg = {};\r\n\r\nif (workState == 0) {\r\n    newMsg.deviceState = \"Standby: Initialization\";\r\n} else if (workState == 1) {\r\n    newMsg.deviceState = \"Standby: Insulation impedance detection\";\r\n} else if (workState == 2) {\r\n    newMsg.deviceState = \"Standby: Illumination detection\";\r\n} else if (workState == 3) {\r\n    newMsg.deviceState = \"Standby: Grid detection\";\r\n} else if (workState == 40960) {\r\n    newMsg.deviceState = \"Standby: No light\";\r\n} else if (workState == 256) {\r\n    newMsg.deviceState = \"Startup\";\r\n} else if (workState == 512) {\r\n    newMsg.deviceState = \"Running: Grid-On\";\r\n} else if (workState == 513) {\r\n    newMsg.deviceState = \"Running: Power limit\";\r\n} else if (workState == 514) {\r\n    newMsg.deviceState = \"Running: Grid-On: Self-derating\";\r\n} else if (workState == 2560) {\r\n    newMsg.deviceState = \"Running: Off-grid charging\";\r\n} else if (workState == 768) {\r\n    newMsg.deviceState = \"Shutdown: Abnormal\";\r\n} else if (workState == 769) {\r\n    newMsg.deviceState = \"Shutdown: By command\";\r\n} else if (workState == 770) {\r\n    newMsg.deviceState = \"Shutdown: OVGR\";\r\n} else if (workState == 771) {\r\n    newMsg.deviceState = \"Shutdown: Communication disconnected\";\r\n} else if (workState == 772) {\r\n    newMsg.deviceState = \"Shutdown: Power limit\";\r\n} else if (workState == 773) {\r\n    newMsg.deviceState = \"Shutdown: Manual power-on required\";\r\n} else if (workState == 774) {\r\n    newMsg.deviceState = \"Shutdown: DC switch is off\";\r\n} else if (workState == 775) {\r\n    newMsg.deviceState = \"Shutdown: Fast shutdown\";\r\n} else if (workState == 776) {\r\n    newMsg.deviceState = \"Shutdown: Input underpower\";\r\n} else if (workState == 777) {\r\n    newMsg.deviceState = \"Shutdown: NS protection\";\r\n} else if (workState == 778) {\r\n    newMsg.deviceState = \"Shutdown: Quickly by command\";\r\n} else if (workState == 1025) {\r\n    newMsg.deviceState = \"Power grid scheduling: cosphi-P curve\";\r\n} else if (workState == 1026) {\r\n    newMsg.deviceState = \"Power grid scheduling: Q-U curve\";\r\n} else if (workState == 1027) {\r\n    newMsg.deviceState = \"Power grid scheduling: PF-U curve\";\r\n} else if (workState == 1028) {\r\n    newMsg.deviceState = \"Power grid dispatching: Dry contact\";\r\n} else if (workState == 1029) {\r\n    newMsg.deviceState = \"Power grid scheduling: Q-P curve\";\r\n} else if (workState == 1280) {\r\n    newMsg.deviceState = \"Spot Check Ready\";\r\n} else if (workState == 1281) {\r\n    newMsg.deviceState = \"Spot check in process\";\r\n} else if (workState == 1536) {\r\n    newMsg.deviceState = \"Checking\";\r\n} else if (workState == 1792) {\r\n    newMsg.deviceState = \"AFCI self-test\";\r\n} else if (workState == 2048) {\r\n    newMsg.deviceState = \"IV scanning\";\r\n} else if (workState == 2304) {\r\n    newMsg.deviceState = \"DC input detection\";\r\n} else if (workState == 101) {\r\n    newMsg.deviceState = \"Disconnected\";\r\n} else {\r\n    newMsg.deviceState = \"Unknown state\";\r\n}\r\n\r\nreturn {msg: newMsg, metadata: metadata, msgType: msgType};\r\n"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b7-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "translate work state no to cmnt",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 3179,
+        "layoutY" : 314
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "cd7cbd40-da14-11ef-8d13-5bafd422cb26"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b8-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2054,
+        "layoutY" : 277
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "// Define the allowed keys\r\nvar allowedKeys = [\"active_power\",\"Vab\",\"Vbc\",\"Vca\",\"lvABreaker\",\"lvBBreaker\",\"G1Isolator\",\"G2Breaker\",\"transformer_oil_temperature\",\"generation\",\"solar_radiation\"];\r\n\r\n// Create an empty object to hold filtered data\r\nvar filteredData = {};\r\n\r\n// Iterate over the incoming data and select only allowed keys\r\nfor (var key in msg) {\r\n    if (allowedKeys.indexOf(key) > -1) {\r\n        filteredData[key] = msg[key];\r\n    }\r\n}\r\n\r\n// Always return a valid result, even if no keys match\r\nreturn { msg: filteredData, metadata: metadata, msgType: msgType };\r\n",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3912b9-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "filtering unwanted datakeys",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2306,
+        "layoutY" : 272
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "// Stop processing if filteredData is empty\r\nreturn Object.keys(msg).length > 0;\r\n",
+        "tbelScript" : "// Stop processing if filteredData is empty\r\nreturn Object.keys(msg).length > 0;\r\n"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "filtering empty msgs",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2293,
+        "layoutY" : 355
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var deviceName = metadata.deviceName; // Retrieve the device name from metadata\nvar newTelemetry = {}; // Object to hold the modified telemetry data\nvar plantName = deviceName.split(\"_\")[0];\nmetadata.plantName =plantName;\n// Iterate over the incoming telemetry keys\nfor (var key in msg) {\n    if (msg.hasOwnProperty(key)) {\n        // Add device name as a prefix to each key\n        var trimmedName = deviceName.substring(deviceName.indexOf(\"_\") + 1);\n        var newKey = trimmedName + \"_\" + key;\n        newTelemetry[newKey] = msg[key];\n    }\n}\n\n// Set the modified telemetry data to the message\nmsg = newTelemetry;\nreturn { msg: msg, metadata: metadata, msgType: msgType };",
+        "tbelScript" : "var deviceName = metadata.deviceName; // Retrieve the device name from metadata\nvar newTelemetry = {}; // Object to hold the modified telemetry data\n\n// Iterate over the incoming telemetry keys\nfor (var key in msg) {\n    if (msg.hasOwnProperty(key)) {\n        // Add device name as a prefix to each key\n        var newKey = deviceName + \"_\" + key;\n        newTelemetry[newKey] = msg[key];\n    }\n}\n\n// Set the modified telemetry data to the message\nmsg = newTelemetry;\nreturn { msg: msg, metadata: metadata, msgType: msgType };"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Add prefix as a device name",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 2101,
+        "layoutY" : 31
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "cd7cbd40-da14-11ef-8d13-5bafd422cb26"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 2607,
+        "layoutY" : 887
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "cd7cbd40-da14-11ef-8d13-5bafd422cb26"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c3-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 4096,
+        "layoutY" : 824
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "cd7cbd40-da14-11ef-8d13-5bafd422cb26"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c4-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 4521,
+        "layoutY" : 468
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "dec4df30-5672-11f0-a884-1f3ae4cdf898"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c5-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : null,
+        "layoutX" : 4175,
+        "layoutY" : 563
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : null,
+        "ruleChainId" : "cd7cbd40-da14-11ef-8d13-5bafd422cb26"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c6-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Push Telemetry to Cloud",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1727,
+        "layoutY" : 30
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : true,
+        "fetchTo" : "DATA",
+        "clientAttributeNames" : [ ],
+        "sharedAttributeNames" : [ ],
+        "serverAttributeNames" : [ ],
+        "latestTsKeyNames" : [ "deviceState", "workStateColour" ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c7-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Get state and Colour",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 375,
+        "layoutY" : 821
+      },
+      "configuration" : {
+        "periodValue" : 1,
+        "periodTimeUnit" : "MINUTES",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "countAlarmsForChildEntities" : true,
+        "parentEntitiesQuery" : {
+          "type" : "single",
+          "entityId" : {
+            "entityType" : "ASSET",
+            "id" : "0e4b4070-50ff-11ef-b4ce-d5aee9e495ad"
+          },
+          "childRelationsQuery" : {
+            "fetchLastLevelOnly" : null,
+            "direction" : "FROM",
+            "maxLevel" : null,
+            "filters" : [ {
+              "relationType" : "Contains",
+              "entityTypes" : [ "DEVICE", "ASSET" ]
+            } ]
+          }
+        },
+        "alarmsCountMappings" : [ {
+          "target" : "alarmsCount",
+          "typesList" : [ ],
+          "severityList" : [ "CRITICAL" ],
+          "statusList" : [ "ACTIVE_UNACK", "CLEARED_UNACK" ]
+        } ]
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3939c8-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Get Critical Unack Alarms",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.latest.alarm.TbAlarmsCountNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 623,
+        "layoutY" : 822
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save Alarm Count",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 377,
+        "layoutY" : 901
+      },
+      "configuration" : {
+        "periodValue" : 1,
+        "periodTimeUnit" : "MINUTES",
+        "outMsgType" : "POST_TELEMETRY_REQUEST",
+        "parentEntitiesQuery" : {
+          "type" : "single",
+          "entityId" : {
+            "entityType" : "ASSET",
+            "id" : "0e4b4070-50ff-11ef-b4ce-d5aee9e495ad"
+          },
+          "childRelationsQuery" : {
+            "fetchLastLevelOnly" : false,
+            "direction" : "FROM",
+            "maxLevel" : "",
+            "filters" : [ {
+              "relationType" : "Contains",
+              "entityTypes" : [ "DEVICE", "ASSET" ]
+            } ]
+          }
+        },
+        "aggMappings" : [ {
+          "sourceScope" : "LATEST_TELEMETRY",
+          "source" : "alarmsCount",
+          "defaultValue" : 0,
+          "aggFunction" : "SUM",
+          "target" : "criticUnackAlarms"
+        } ]
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Aggregate Critical Unack Alarm Count",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.analytics.latest.telemetry.TbAggLatestTelemetryNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1343,
+        "layoutY" : 1033
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : true,
+        "fetchTo" : "DATA",
+        "clientAttributeNames" : [ ],
+        "sharedAttributeNames" : [ ],
+        "serverAttributeNames" : [ "totalCapacity" ],
+        "latestTsKeyNames" : [ ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Get Capacity",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1468,
+        "layoutY" : 1234
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var newMsg = {};\r\nvar Capacity = msg.ss_totalCapacity;     // Capacity in MW\r\n\r\nnewMsg.sum_EnergyMeter_generation = msg.sum_EnergyMeter_generation;\r\n\r\n// Energy meter is in kWh. Hence multiplied by 1000\r\nvar hoursElapsed = msg.periodInMs / (1000 * 3600);\r\nvar maxPossibleGeneration = (Capacity * 1000) * hoursElapsed * 2;\r\n\r\n\r\n\r\nif(hoursElapsed > 0 && msg.sum_EnergyMeter_deltaGen < maxPossibleGeneration && msg.sum_EnergyMeter_deltaGen>=0){\r\n    newMsg.sum_EnergyMeter_deltaGen = msg.sum_EnergyMeter_deltaGen;\r\n    //newMsg.maxPossibleGeneration = maxPossibleGeneration;\r\n} else {\r\n    newMsg.sum_EnergyMeter_deltaGen = 0;\r\n    //newMsg.maxPossibleGeneration = maxPossibleGeneration;\r\n}\r\n\r\nreturn { msg: newMsg, metadata: msg.metadata, msgType: msgType };\r\n",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d3-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Filter Outliers",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1428,
+        "layoutY" : 860
+      },
+      "configuration" : {
+        "messageNames" : [ "sum_EnergyMeter_generation" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d4-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Check total gen",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1721,
+        "layoutY" : 427
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3960d5-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "P341 Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbDeviceTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1723,
+        "layoutY" : 512
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "PLC Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbDeviceTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1724,
+        "layoutY" : 599
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Energy Meter Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbDeviceTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1990,
+        "layoutY" : 598
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var deviceName = metadata.deviceName; // Retrieve the device name from metadata\nvar plantName = deviceName.split(\"_\")[0];\nmetadata.plantName =plantName;\n\n\nvar V_avg = msg.V_avg;\nvar reactive_power = msg.reactive_power;\nvar active_power = msg.active_power;\nvar grid_frequency = msg.grid_frequency;\nvar PF = msg.PF;\n\nvar newMsg =  {};\nif(active_power<15000)\n{\nnewMsg.V_avg = V_avg;\nnewMsg.reactive_power = reactive_power;\nnewMsg.active_power = active_power;\nnewMsg.grid_frequency = grid_frequency;\nnewMsg.PF = PF;\n}\n\nreturn {msg: newMsg , metadata: metadata, msgType: msgType};",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Energy Meter Mapping",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2913,
+        "layoutY" : 311
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : false,
+        "fetchTo" : "DATA",
+        "clientAttributeNames" : [ ],
+        "sharedAttributeNames" : [ ],
+        "serverAttributeNames" : [ ],
+        "latestTsKeyNames" : [ "currentPerformanceRatio_continues", "EnergyMeter_dailyGeneration", "monthly_generation", "mainBreaker", "mainIsolator", "incomerIsolator", "B1-Logger_Vab", "B1-Logger_Vbc", "B1-Logger_Vca", "B1_STS_lvABreaker", "B1_STS_lvBBreaker", "B1_STS_G1Isolator", "B1_STS_G2Breaker", "B1_STS_transformer_oil_temperature", "B2-Logger_Vab", "B2-Logger_Vbc", "B2-Logger_Vca", "B2_STS_lvABreaker", "B2_STS_lvBBreaker", "B2_STS_G1Isolator", "B2_STS_G2Breaker", "B2_STS_transformer_oil_temperature", "serviceStatus", "alarmOvercurrent", "alarmEarthFault", "alarmDfdt", "alarmLvrt", "alarmOverVoltage", "alarmOverFrequncy", "alarmUnderFrequncy", "daily_generation", "daily_generation_continues", "avg_solar_radiation", "solar_radiation", "p341_active_power", "p341_reactive_power", "PLC_solar_radiation", "EnergyMeter_active_power", "yearly_generation", "monthly_generation_continues", "budget_mon_yield", "criticUnackAlarms", "V_avg", "reactive_power", "active_power", "grid_frequency", "PF", "grid_avalibility" ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e3-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Other Telemetry to Push",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2654,
+        "layoutY" : 310
+      },
+      "configuration" : {
+        "msgCount" : 0,
+        "periodInSeconds" : 60,
+        "scriptLang" : "TBEL",
+        "jsScript" : "var msg = { temp: 42, humidity: 77 };\nvar metadata = { data: 40 };\nvar msgType = \"POST_TELEMETRY_REQUEST\";\n\nreturn { msg: msg, metadata: metadata, msgType: msgType };",
+        "tbelScript" : "var msg = {};\nvar metadata = {};\nvar msgType = \"POST_TELEMETRY_REQUEST\";\n\nreturn { msg: msg, metadata: metadata, msgType: msgType };",
+        "originatorId" : "0e4b4070-50ff-11ef-b4ce-d5aee9e495ad",
+        "originatorType" : "ASSET"
+      },
+      "configurationVersion" : 2,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e4-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "KSP Plant 1 min",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.debug.TbMsgGeneratorNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1726,
+        "layoutY" : 681
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e5-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Energy Meter Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbDeviceTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1988,
+        "layoutY" : 679
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var deviceName = metadata.deviceName; // Retrieve the device name from metadata\nvar plantName = deviceName.split(\"_\")[0];\nmetadata.plantName =plantName;\n\n\nvar solar_radiation = msg.wstn1_horiz_irradiance;\n\n\nvar newMsg =  {};\nnewMsg.solar_radiation = solar_radiation;\n\n\nreturn {msg: newMsg , metadata: metadata, msgType: msgType};",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e6-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Weather Station Mapping",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1716,
+        "layoutY" : 269
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e7-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Device Filter",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbDeviceTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1817,
+        "layoutY" : 799
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return {msg: msg, metadata: metadata, msgType: msgType};",
+        "tbelScript" : "// Get current time in milliseconds\r\nvar nowMs = Date.now();\r\nvar data = [];\r\n\r\n// Your 16 days of generation data\r\nvar values = [16840, 17332, 66512, 38706, 67952, 74856, 72142, 24252, 77608, 56664, 62636, 58902, 61838, 53764, 48576, 60476];\r\n\r\nfor (var i = 0; i < values.length; i++) {\r\n    // Create a new date object for each iteration\r\n    var d = new Date(nowMs);\r\n    \r\n    // Set to March 1st + i\r\n    d.setFullYear(2026);\r\n    d.setMonth(2); // March\r\n    d.setDate(1 + i);\r\n    \r\n    // Normalize to midnight\r\n    d.setHours(0, 0, 0, 0);\r\n\r\n    data.push({\r\n        ts: d.getTime(),\r\n        values: {\r\n            EnergyMeter_dailyGeneration: values[i]\r\n        }\r\n    });\r\n}\r\n\r\nreturn {\r\n    msg: data,\r\n    metadata: metadata,\r\n    msgType: 'POST_TELEMETRY_REQUEST'\r\n};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e8-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Save previous",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2080,
+        "layoutY" : 809
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f3987e9-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Split",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbSplitArrayMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2308,
+        "layoutY" : 1114
+      },
+      "configuration" : {
+        "originatorSource" : "ENTITY",
+        "preserveOriginatorIfCustomer" : false,
+        "entityType" : "ASSET",
+        "entityNamePattern" : "KSP_Plant",
+        "relationsQuery" : {
+          "direction" : "FROM",
+          "maxLevel" : 1,
+          "filters" : [ {
+            "relationType" : "Contains",
+            "entityTypes" : [ ],
+            "negate" : false
+          } ],
+          "fetchLastLevelOnly" : false
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39aef0-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "New",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbChangeOriginatorNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 2191,
+        "layoutY" : 1213
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "return {msg: msg, metadata: metadata, msgType: msgType};",
+        "tbelScript" : "return {msg: msg, metadata: metadata, msgType: msgType};"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39aef1-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Nw",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 839,
+        "layoutY" : 586
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "// 1. Convert metadata strings to proper types\r\nvar lastStatus = metadata.ss_lastStatus; \r\nvar lastTime = parseInt(metadata.ss_lastMessageTime || 0);\r\nvar currentTime = new Date().getTime();\r\n\r\n// Convert string \"true\"/\"false\" to actual Boolean\r\nvar currentActive = (metadata.ss_active === \"true\" || msg.ss_active === true);\r\n\r\nvar timeWindow = 5000; \r\nvar isTooSoon = (lastTime !== 0) && (currentTime - lastTime < timeWindow);\r\n\r\n// 2. Logic Gate\r\nif (!isTooSoon) {\r\n    if (currentActive === false && lastStatus !== 'offline') {\r\n        return { \r\n            msg: { status: 'EDGE-OFFLINE', emoji: '🚨', next: 'offline', ts: currentTime }, \r\n            metadata: metadata, \r\n            msgType: 'POST_TELEMETRY_REQUEST' \r\n        };\r\n    } \r\n    else if (currentActive === true && lastStatus === 'offline') {\r\n        return { \r\n            msg: { status: 'EDGE-ONLINE', emoji: '🌐',next: 'online', ts: currentTime }, \r\n            metadata: metadata, \r\n            msgType: 'POST_TELEMETRY_REQUEST' \r\n        };\r\n    }\r\n}\r\n\r\n// 3. IMPORTANT: If the logic above isn't met, the script returns nothing.\r\n// If you don't have a \"False\" chain connected, you see the \"Empty\" error.\r\nreturn [];",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39aef2-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Activeness check with time window",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.transform.TbTransformMsgNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 563,
+        "layoutY" : 433
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39d600-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Check the edge details",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbOriginatorTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 604,
+        "layoutY" : 545
+      },
+      "configuration" : {
+        "tellFailureIfAbsent" : true,
+        "fetchTo" : "METADATA",
+        "clientAttributeNames" : [ ],
+        "sharedAttributeNames" : [ ],
+        "serverAttributeNames" : [ "active", "lastStatus", "lastMessageTime" ],
+        "latestTsKeyNames" : [ ],
+        "getLatestValueWithTs" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39d601-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Activeness",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.metadata.TbGetAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1031,
+        "layoutY" : 645
+      },
+      "configuration" : {
+        "forwardMsgToDefaultRuleChain" : false,
+        "ruleChainId" : "ac47a7e0-3330-11f1-b910-4b7e9f57320f"
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "6f39d602-3d2d-11f1-91cc-6b926e395940"
+      },
+      "name" : "Switch to whatsapp rule chain",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.flow.TbRuleChainInputNode"
+    } ],
+    "ruleChainConnections" : null
+  },
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}
